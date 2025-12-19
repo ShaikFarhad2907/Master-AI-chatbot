@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Career Mentor AI - Roadmap Bot",
+  "description": "A Telegram-style career mentor that generates structured learning roadmaps for any skill using Gemini AI.",
+  "requestFramePermissions": []
+}
